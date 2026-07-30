@@ -1,0 +1,44 @@
+# KiCad backups & autosave
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+_autosave-*
+*.000
+
+# Lock files (present only while KiCad is open)
+~*.lck
+*.lck
+
+# Local UI state — machine-specific, do not track
+*.kicad_prl
+
+# Library cache — regenerated automatically
+fp-info-cache
+
+# Editor / OS junk
+.history/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated fabrication & assembly output
+gerbers/
+*.gbr
+*.gbrjob
+*.drl
+*.ps
+*.dxf
+*.stp
+*.step
+*.wrl
+*.net
+
+# Simulation output
+*.raw
+*.sim.raw
+spice/
+
+# Uncomment if you'd rather not track the generated BOM
+# *.csv
