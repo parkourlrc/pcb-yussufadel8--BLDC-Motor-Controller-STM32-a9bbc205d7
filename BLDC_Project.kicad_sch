@@ -9799,8 +9799,8 @@
 		)
 	)
 	(sheet
-		(at 51.308 250.952)
-		(size 30.734 19.558)
+		(at 91.694 209.55)
+		(size 49.276 35.814)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9815,7 +9815,7 @@
 		)
 		(uuid "344d80bf-d7a1-4635-9bec-7466f07a8cd8")
 		(property "Sheetname" "G431"
-			(at 51.308 250.2404 0)
+			(at 91.694 208.8384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9826,7 +9826,7 @@
 			)
 		)
 		(property "Sheetfile" "G431.kicad_sch"
-			(at 51.308 271.0946 0)
+			(at 91.694 245.9486 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9845,8 +9845,8 @@
 		)
 	)
 	(sheet
-		(at 23.114 252.476)
-		(size 20.066 16.256)
+		(at 42.418 211.074)
+		(size 31.75 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9860,8 +9860,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "66c7b570-a7f2-479b-9bc8-7282a02e3461")
-		(property "Sheetname" "Sheet1"
-			(at 23.114 251.7644 0)
+		(property "Sheetname" "F103"
+			(at 42.418 210.3624 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9871,8 +9871,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
-			(at 23.114 269.3166 0)
+		(property "Sheetfile" "F103.kicad_sch"
+			(at 42.418 242.1386 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9891,8 +9891,8 @@
 		)
 	)
 	(sheet
-		(at 86.36 252.222)
-		(size 34.036 17.272)
+		(at 160.528 211.074)
+		(size 49.784 32.258)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9907,7 +9907,7 @@
 		)
 		(uuid "d95d41cc-3915-4ca6-9f74-01e13306d772")
 		(property "Sheetname" "Inverter"
-			(at 86.36 251.5104 0)
+			(at 160.528 210.3624 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9918,7 +9918,7 @@
 			)
 		)
 		(property "Sheetfile" "Inverter.kicad_sch"
-			(at 86.36 270.0786 0)
+			(at 160.528 243.9166 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
