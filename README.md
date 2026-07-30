@@ -113,7 +113,3 @@ Recommended checks before ordering:
 ## Firmware
 
 _Planned._ Firmware for the STM32G431 (FOC / six-step commutation) and the STM32F103 USB-SWD bridge will be added here under `firmware/`.
-
-## License
-
-Not yet chosen.
